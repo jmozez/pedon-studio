@@ -1,0 +1,17 @@
+{
+  "version": "2.0.5",
+  "tag": "v2.0.5",
+  "page": "https://github.com/jm0535/pedon/releases/tag/v2.0.5",
+  "release": {
+    "name": "Pedon-Studio-2.0.5-release.apk",
+    "url": "https://github.com/jm0535/pedon/releases/download/v2.0.5/Pedon-Studio-2.0.5-release.apk",
+    "sha256": "8b240e65174fb4aab2acf34102d9971862f4a91544ac6fdd266b684ddba2a4b3",
+    "size": 1615405
+  },
+  "debug": {
+    "name": "Pedon-Studio-2.0.5-debug.apk",
+    "url": "https://github.com/jm0535/pedon/releases/download/v2.0.5/Pedon-Studio-2.0.5-debug.apk",
+    "sha256": "43127714f023efaa26b57e1ded2f77d5f56e980fe3a720909e3bfc0f0394d091",
+    "size": 9384464
+  }
+}

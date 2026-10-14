@@ -1,0 +1,36 @@
+2.0.5
+• Documentation and website updates — the app now also runs in the browser at pedonstudio.in4metrix.dev/app
+
+2.0.4
+• Wider content layout on tablets and large screens
+• Web app installable from the browser (offline capable)
+
+2.0.3
+• Fixed app layout overlapping the phone status bar, navigation bar and camera cutout
+• Status and navigation bar icons now readable in both dark and light mode
+
+2.0.2
+• Fixed FAO 2006 mottle and fine-root abundance classes in the field description tool
+• Fixed a WRB engine crash on profiles with unrecorded horizon depths
+• Website and user guide links in Help and About
+• Fixed copy/share status messages on the Export screen
+
+2.0.1
+• Security hardening: strict content security policy with no inline scripts, safer handling of imported backups
+• Signed with a new release key — export a JSON backup, uninstall 2.0.0, install 2.0.1, then restore
+• Camera capture option now offered on Android 11+
+• Links open in your browser
+• Android backup and device transfer disabled to protect field data
+• Backup file import limited to 64 MB; removed unused sync code
+• Themed (monochrome) launcher icon on Android 13+
+• Fixed welcome screen, phone menu, theme and header issues
+• 415 automated checks, all passing
+
+2.0.0
+• Complete WRB 2022 engine with 22 diagnostic calculators
+• All 32 Reference Soil Groups covered (Technosols and Cryosols added)
+• Qualifier evaluation system with depth specifications
+• Final WRB name generation
+• Dark/light mode with manual toggle
+• Help tab with guides and FAQ
+• First-launch onboarding
